@@ -35,7 +35,7 @@ graph TD
     user["User<br>[External]"] -->|"Uses | Web Browser"| web_ui["Web UI<br>/interfazweb.py"]
 
 ```
-# Unnamed CodeViz Diagram
+# simplyfied version
 
 ```mermaid
 graph TD
